@@ -1,0 +1,13 @@
+### Welcome to the SphealBot.NET wiki!
+
+Refer to the sidebar on the right for a list of Wiki topics.
+(On mobile, the sidebar is at the bottom of this page... keep scrolling!)
+
+SphealBot.NET is a fork of [SysBot](https://github.com/kwsch/SysBot.NET) and provides all of the regular features, but adds OT capabilities.
+As of current it is able to do the following games:
+
+* Legends Arceus (Reads off trade partner data)
+* Brilliant Diamond & Shining Pearl (Only Offerred Mon)
+* Scarlet & Violet (Reads off trade partner data)
+
+More details for each game can be found in the sidebar.
