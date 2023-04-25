@@ -16,7 +16,7 @@ When a pokemon can be OT swapped, the following will be changed:
 * Encryption Constant (EC) - Will be rerolled to a random one to ensure it's not a clone
 * Checksum Refresh (To ensure it's not a clone)
 
-Should an attempt fail (Did not pass Legality Check), the original PB8 file is sent instead
+Should an attempt fail (Did not pass Legality Check), the original PK9 file is sent instead
 
 ## Additional Features
 
