@@ -1,7 +1,6 @@
 ## Scarlet & Violet OT Capabilities
 
-Code was referenced from genning feature on [Sinthrill](https://github.com/Sinthrill/SysSwapBot.NET) and given additional features.
-This OT code is tailored for own bot and must be changed on your own to suit your own needs.
+This OT code is tailored for my own bot and must be changed on your own to suit your own needs.
 
 When a pokemon can be OT swapped, the following will be changed:
 
@@ -29,3 +28,6 @@ Should an attempt fail (Did not pass Legality Check), the original PK9 file is s
 * Allows Raid mons (7 Star raids) to OT change
 * Prevents certain OT names from being OT swapped
 * Whitelisting of users for Favoritism (Allows users that are whitelisted to have no cooldown regardless of cooldown set)
+* OTSwapping
+* Pokeball Swapping
+* Pokeball selecting on Ledy Trades
