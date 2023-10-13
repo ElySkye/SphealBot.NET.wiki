@@ -1,1 +1,1 @@
-Spheal is good.
+Made together with [PhantomL98](https://github.com/PhantomL98/SysBot.NET) (Collaborator)
