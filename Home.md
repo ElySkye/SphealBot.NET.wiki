@@ -3,8 +3,8 @@
 Refer to the sidebar on the right for a list of Wiki topics.
 (On mobile, the sidebar is at the bottom of this page... keep scrolling!)
 
-SphealBot.NET is a fork of [SysBot](https://github.com/kwsch/SysBot.NET) and provides all of the regular features, with more.
+SphealBot.NET is a Distribution-oriented fork of [SysBot](https://github.com/kwsch/SysBot.NET) and provides all of the regular features, with more.
 
-Made together with [PhantomL98](https://github.com/PhantomL98/SysBot.NET) (Collaborator)
+It contains merged code from [Koi](https://github.com/Koi-3088/ForkBot.NET), [zyro](https://github.com/zyro670/NotForkBot.NET) & [Sinthrill](https://github.com/Sinthrill/SysSwapBot.NET)'s forks with some differences.
 
-to be edited to list features
+Pokemon Images are forked from [BakaKaito](https://github.com/BakaKaito/HomeImages)'s HomeImages
